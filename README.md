@@ -1,6 +1,6 @@
 # ClassDesk
 
-A simple web app that helps Class Representatives and students track assignments, homework, and deadlines in one organized place.
+A simple web app that helps Class Representatives and students track assignments, homework, and deadlines in one organized place instead of digging whatsapp chats.
 
 ## Tech Stack
 - Frontend: Next.js, Tailwind CSS
@@ -11,4 +11,4 @@ A simple web app that helps Class Representatives and students track assignments
 - Deployment: Vercel + Render
 
 ## Setup
-Setup — coming soon.
+Setup coming soon.
